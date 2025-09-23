@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Report Card</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse; 
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #16a085;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eafaf1;
+        }
+
+        tr:hover {
+            background-color: #d1f2eb;
+        }
+    </style>
+</head>
+<body>
+    <h1>Student Report Card</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Subject</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>101</td>
+                <td>Deva</td>
+                <td>Math</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>102</td>
+                <td>Shyam</td>
+                <td>Science</td>
+                <td>88</td>
+            </tr>
+            <tr>
+                <td>103</td>
+                <td>Arjun</td>
+                <td>English</td>
+                <td>92</td>
+            </tr>
+        
+            <tr>
+                <td colspan="2"><strong>Total Marks</strong></td>
+                <td colspan="2">275</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
